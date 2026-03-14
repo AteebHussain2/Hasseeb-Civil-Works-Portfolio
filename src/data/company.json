@@ -1,26 +1,26 @@
 {
-  "name": "Hasseeb Civil Works",
+  "name": "Sufi Construction Services",
   "tagline": "Building Dreams Into Reality",
   "subTagline": "Premium Construction & Civil Engineering Services",
-  "description": "Hasseeb Civil Works is a leading construction and civil engineering company with over 15 years of experience delivering exceptional residential, commercial, and infrastructure projects. We combine innovative engineering with superior craftsmanship to turn your vision into reality.",
+  "description": "Sufi Construction Services is a leading construction and civil engineering company with over 50 years of experience delivering exceptional residential, commercial, and infrastructure projects. We combine innovative engineering with superior craftsmanship to turn your vision into reality.",
   "mission": "To deliver world-class construction solutions that exceed client expectations through innovation, integrity, and unmatched craftsmanship.",
   "vision": "To be the most trusted and respected construction company, recognized for quality, reliability, and transformative projects that shape communities.",
   "values": ["Integrity", "Quality", "Innovation", "Safety", "Client Focus"],
-  "founded": 2009,
-  "registrationNo": "HCW-2009-PKX01",
+  "founded": 1973,
+  "registrationNo": "SCS-1973-PKX01",
   "employees": "50+",
   "logo": "/images/logo.png",
   "contact": {
     "phone": "+92 300 1234567",
     "phone2": "+92 321 9876543",
-    "email": "info@hasseebcivilworks.com",
-    "email2": "projects@hasseebcivilworks.com",
-    "address": "123 Construction Avenue, Blue Area, Islamabad, Pakistan",
-    "city": "Islamabad",
+    "email": "",
+    "email2": "student2ateeb.hussain@gmail.com",
+    "address": "Walton Cantt, Lahore, Pakistan",
+    "city": "Lahore",
     "country": "Pakistan",
-    "postalCode": "44000",
-    "mapLat": 33.7294,
-    "mapLng": 73.0931
+    "postalCode": "54000",
+    "mapLat": 31.5204,
+    "mapLng": 74.3587
   },
   "serviceAreas": ["Islamabad", "Rawalpindi", "Lahore", "Karachi", "Peshawar"],
   "workingHours": {
@@ -32,7 +32,7 @@
     "instagram": "https://instagram.com/hasseebcivilworks",
     "linkedin": "https://linkedin.com/company/hasseebcivilworks",
     "youtube": "https://youtube.com/@hasseebcivilworks",
-    "whatsapp": "https://wa.me/923001234567"
+    "whatsapp": "https://wa.me/923221489880"
   },
   "certifications": [
     "ISO 9001:2015 Quality Management",

@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "value": 250,
+    "value": 100000,
     "suffix": "+",
     "label": "Projects Completed",
     "description": "Successfully delivered projects across Pakistan",
@@ -9,7 +9,7 @@
   },
   {
     "id": 2,
-    "value": 15,
+    "value": 50,
     "suffix": "+",
     "label": "Years Experience",
     "description": "Of excellence in construction & civil engineering",
@@ -17,7 +17,7 @@
   },
   {
     "id": 3,
-    "value": 200,
+    "value": 1000,
     "suffix": "+",
     "label": "Happy Clients",
     "description": "Trust us with their construction needs",

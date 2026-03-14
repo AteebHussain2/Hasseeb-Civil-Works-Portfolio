@@ -105,7 +105,7 @@ export default function HeroSection() {
               maxWidth: '580px',
             }}
           >
-            Hasseeb Civil Works delivers exceptional construction and civil engineering solutions — from luxury homes to landmark infrastructure. Quality, precision, and excellence in every project.
+            Sufi Construction Services delivers exceptional construction and civil engineering solutions — from luxury homes to landmark infrastructure. Quality, precision, and excellence in every project.
           </motion.p>
 
           {/* CTAs */}
@@ -137,8 +137,8 @@ export default function HeroSection() {
             }}
           >
             {[
-              { value: '250+', label: 'Projects Done' },
-              { value: '15+', label: 'Years Experience' },
+              { value: '100000+', label: 'Projects Done' },
+              { value: '50+', label: 'Years Experience' },
               { value: '200+', label: 'Happy Clients' },
             ].map((stat) => (
               <div key={stat.label} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>

@@ -93,7 +93,7 @@ export default function Navbar() {
             </div>
             <div style={{ textAlign: 'left' }}>
               <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '1.05rem', color: 'var(--text-primary)', lineHeight: 1.1 }}>
-                Hasseeb Civil Works
+                Sufi Construction Services
               </div>
               <div style={{ fontSize: '0.65rem', color: 'var(--accent)', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600 }}>
                 Construction & Engineering

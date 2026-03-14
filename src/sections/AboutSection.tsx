@@ -42,7 +42,7 @@ export default function AboutSection() {
             }}>
               <Image
                 src="/images/about.jpg"
-                alt="Hasseeb Civil Works team at work"
+                alt="Sufi Construction Services team at work"
                 fill
                 style={{ objectFit: 'cover' }}
                 onError={(e) => {

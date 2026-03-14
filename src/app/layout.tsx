@@ -20,11 +20,11 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.hasseebcivilworks.com"),
   title: {
-    default: "Hasseeb Civil Works | Premier Construction & Civil Engineering Company",
-    template: "%s | Hasseeb Civil Works",
+    default: "Sufi Construction Services | Premier Construction & Civil Engineering Company",
+    template: "%s | Sufi Construction Services",
   },
   description:
-    "Hasseeb Civil Works is Pakistan's trusted construction and civil engineering company. 15+ years delivering luxury residences, commercial buildings, infrastructure projects, and renovations across Islamabad, Rawalpindi, Lahore & more.",
+    "Sufi Construction Services is Pakistan's trusted construction and civil engineering company. 50+ years delivering luxury residences, commercial buildings, infrastructure projects, and renovations across Islamabad, Rawalpindi, Lahore & more.",
   keywords: [
     "construction company Islamabad",
     "civil engineering Pakistan",
@@ -32,16 +32,16 @@ export const metadata: Metadata = {
     "residential construction Pakistan",
     "commercial construction Islamabad",
     "renovation company Pakistan",
-    "Hasseeb Civil Works",
+    "Sufi Construction Services",
     "best construction company Islamabad",
     "infrastructure contractor Pakistan",
     "interior design Islamabad",
     "project management construction",
     "building contractor Rawalpindi",
   ],
-  authors: [{ name: "Hasseeb Civil Works" }],
-  creator: "Hasseeb Civil Works",
-  publisher: "Hasseeb Civil Works",
+  authors: [{ name: "Sufi Construction Services" }],
+  creator: "Sufi Construction Services",
+  publisher: "Sufi Construction Services",
   robots: {
     index: true,
     follow: true,
@@ -57,24 +57,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_PK",
     url: "https://www.hasseebcivilworks.com",
-    siteName: "Hasseeb Civil Works",
-    title: "Hasseeb Civil Works | Premier Construction & Civil Engineering",
+    siteName: "Sufi Construction Services",
+    title: "Sufi Construction Services | Premier Construction & Civil Engineering",
     description:
-      "15+ years of construction excellence in Pakistan. Luxury homes, commercial towers, infrastructure, and renovations. Islamabad | Rawalpindi | Lahore.",
+      "50+ years of construction excellence in Pakistan. Luxury homes, commercial towers, infrastructure, and renovations. Islamabad | Rawalpindi | Lahore.",
     images: [
       {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Hasseeb Civil Works - Premier Construction Company in Pakistan",
+        alt: "Sufi Construction Services - Premier Construction Company in Pakistan",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hasseeb Civil Works | Construction & Civil Engineering",
+    title: "Sufi Construction Services | Construction & Civil Engineering",
     description:
-      "Pakistan's trusted construction company — luxury homes, commercial buildings, and infrastructure. 15+ years, 250+ projects.",
+      "Pakistan's trusted construction company — luxury homes, commercial buildings, and infrastructure. 50+ years, 100000+ projects.",
     images: ["/images/og-image.jpg"],
   },
   alternates: {
@@ -88,14 +88,14 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "GeneralContractor",
-  name: "Hasseeb Civil Works",
+  name: "Sufi Construction Services",
   description:
     "Premier construction and civil engineering company in Pakistan, delivering luxury residences, commercial buildings, infrastructure, and renovation projects.",
   url: "https://www.hasseebcivilworks.com",
   logo: "https://www.hasseebcivilworks.com/images/logo.png",
   image: "https://www.hasseebcivilworks.com/images/hero-bg.jpg",
   telephone: "+92-300-1234567",
-  email: "info@hasseebcivilworks.com",
+  email: "student2ateeb.hussain@gmail.com",
   foundingDate: "2009",
   numberOfEmployees: {
     "@type": "QuantitativeValue",

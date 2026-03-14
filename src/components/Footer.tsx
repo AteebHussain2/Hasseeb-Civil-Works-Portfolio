@@ -65,7 +65,7 @@ export default function Footer() {
               }}>HCW</div>
               <div>
                 <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '1rem', color: 'var(--text-primary)', lineHeight: 1.1 }}>
-                  Hasseeb Civil Works
+                  Sufi Construction Services
                 </div>
                 <div style={{ fontSize: '0.65rem', color: 'var(--accent)', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600 }}>
                   Est. 2009
@@ -168,7 +168,7 @@ export default function Footer() {
               {[
                 { icon: <FaMapMarkerAlt size={14} />, text: '123 Construction Ave, Blue Area, Islamabad, Pakistan' },
                 { icon: <FaPhone size={14} />, text: '+92 300 1234567', href: 'tel:+923001234567' },
-                { icon: <FaEnvelope size={14} />, text: 'info@hasseebcivilworks.com', href: 'mailto:info@hasseebcivilworks.com' },
+                { icon: <FaEnvelope size={14} />, text: 'student2ateeb.hussain@gmail.com', href: 'mailto:student2ateeb.hussain@gmail.com' },
               ].map((item, i) => (
                 <div key={i} style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <div style={{
@@ -226,7 +226,7 @@ export default function Footer() {
           gap: '1rem',
         }}>
           <p style={{ fontSize: '0.825rem', color: 'var(--text-muted)', margin: 0 }}>
-            © {currentYear} Hasseeb Civil Works. All rights reserved.
+            © {currentYear} Sufi Construction Services. All rights reserved.
           </p>
           <div style={{ display: 'flex', gap: '1.5rem' }}>
             {['Privacy Policy', 'Terms of Service', 'Sitemap'].map((item) => (
