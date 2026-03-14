@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Eng. Hasseeb Ahmad",
+    "role": "Founder & CEO",
+    "bio": "A seasoned civil engineer with 20+ years of experience in construction and infrastructure development. Hasseeb founded the company with a vision to bring world-class construction standards to Pakistan.",
+    "avatar": "/images/team/hasseeb.jpg",
+    "qualifications": "MSc Civil Engineering, University of Engineering & Technology",
+    "social": {
+      "linkedin": "https://linkedin.com/in/hasseeb-ahmad",
+      "email": "hasseeb@hasseebcivilworks.com"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Arch. Sana Mirza",
+    "role": "Lead Architect",
+    "bio": "Award-winning architect specializing in sustainable design and innovative building concepts. Sana brings a blend of creativity and technical precision to every project she leads.",
+    "avatar": "/images/team/sana.jpg",
+    "qualifications": "BArch, National College of Arts — LEED AP certified",
+    "social": {
+      "linkedin": "https://linkedin.com/in/sana-mirza",
+      "email": "sana@hasseebcivilworks.com"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Eng. Omar Farooq",
+    "role": "Structural Engineer",
+    "bio": "Specialist in earthquake-resistant structural design and high-rise construction. Omar has led structural engineering for over 50 major projects across Pakistan.",
+    "avatar": "/images/team/omar.jpg",
+    "qualifications": "PhD Structural Engineering, NUST Islamabad — PEC Registered",
+    "social": {
+      "linkedin": "https://linkedin.com/in/omar-farooq",
+      "email": "omar@hasseebcivilworks.com"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Ms. Ayesha Tariq",
+    "role": "Interior Design Director",
+    "bio": "A visionary interior designer with a talent for creating spaces that are both beautiful and deeply functional. Ayesha has designed interiors for luxury residences, hotels, and corporate spaces.",
+    "avatar": "/images/team/ayesha.jpg",
+    "qualifications": "MFA Interior Design, Beaconhouse National University",
+    "social": {
+      "linkedin": "https://linkedin.com/in/ayesha-tariq",
+      "email": "ayesha@hasseebcivilworks.com"
+    }
+  }
+]

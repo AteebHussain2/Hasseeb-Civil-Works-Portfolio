@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "value": 250,
+    "suffix": "+",
+    "label": "Projects Completed",
+    "description": "Successfully delivered projects across Pakistan",
+    "icon": "FaProjectDiagram"
+  },
+  {
+    "id": 2,
+    "value": 15,
+    "suffix": "+",
+    "label": "Years Experience",
+    "description": "Of excellence in construction & civil engineering",
+    "icon": "FaCalendarAlt"
+  },
+  {
+    "id": 3,
+    "value": 200,
+    "suffix": "+",
+    "label": "Happy Clients",
+    "description": "Trust us with their construction needs",
+    "icon": "FaSmile"
+  },
+  {
+    "id": 4,
+    "value": 50,
+    "suffix": "+",
+    "label": "Expert Team",
+    "description": "Skilled engineers, architects & craftsmen",
+    "icon": "FaUsers"
+  }
+]

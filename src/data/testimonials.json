@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmad Raza",
+    "role": "Homeowner",
+    "company": "Private Client",
+    "location": "F-7, Islamabad",
+    "quote": "Hasseeb Civil Works transformed our dream home into reality. The attention to detail, quality of workmanship, and professionalism from start to finish was truly exceptional. I wouldn't trust any other company with my next project.",
+    "rating": 5,
+    "avatar": "/images/testimonials/client1.jpg",
+    "projectType": "Luxury Villa"
+  },
+  {
+    "id": 2,
+    "name": "Sara Khan",
+    "role": "CEO",
+    "company": "Nexus Developers",
+    "location": "Islamabad",
+    "quote": "We've worked with many construction firms over the years, but Hasseeb Civil Works stands out in every dimension. They delivered our corporate tower ahead of schedule and under budget. Truly a world-class team.",
+    "rating": 5,
+    "avatar": "/images/testimonials/client2.jpg",
+    "projectType": "Commercial Tower"
+  },
+  {
+    "id": 3,
+    "name": "Muhammad Bilal",
+    "role": "Director",
+    "company": "Heritage Hospitality Group",
+    "location": "Rawalpindi",
+    "quote": "The hotel renovation was a massive challenge — balancing heritage preservation with modern standards. Hasseeb's team handled it masterfully. Our guests constantly compliment the building's beauty.",
+    "rating": 5,
+    "avatar": "/images/testimonials/client3.jpg",
+    "projectType": "Hotel Renovation"
+  },
+  {
+    "id": 4,
+    "name": "Fatima Malik",
+    "role": "Project Director",
+    "company": "Capital Development Authority",
+    "location": "Islamabad",
+    "quote": "The Ring Road extension project was completed to the highest engineering standards. Their team showed exceptional technical expertise and project management skills throughout the 24-month project.",
+    "rating": 5,
+    "avatar": "/images/testimonials/client4.jpg",
+    "projectType": "Infrastructure"
+  },
+  {
+    "id": 5,
+    "name": "Tariq Hussain",
+    "role": "Homeowner",
+    "company": "Private Client",
+    "location": "E-11, Islamabad",
+    "quote": "Our home renovation exceeded all expectations. They gave us honest pricing, maintained a spotless work site, and finished everything exactly when they promised. My family couldn't be happier.",
+    "rating": 5,
+    "avatar": "/images/testimonials/client5.jpg",
+    "projectType": "Home Renovation"
+  },
+  {
+    "id": 6,
+    "name": "Zara Ahmed",
+    "role": "Managing Director",
+    "company": "Punjab IT Board",
+    "location": "Lahore",
+    "quote": "Delivering a 1.2 billion rupee tech park on schedule with zero major issues is a remarkable achievement. Hasseeb Civil Works proved they can handle the most complex, large-scale projects with ease.",
+    "rating": 5,
+    "avatar": "/images/testimonials/client6.jpg",
+    "projectType": "Tech Park"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Residential Construction",
+    "slug": "residential-construction",
+    "shortDescription": "Custom homes built with precision, quality, and your vision at heart.",
+    "description": "We design and build beautiful, durable residential properties — from luxury villas to modern family homes. Our end-to-end service covers architectural planning, structural work, interiors, and finishing.",
+    "icon": "FaHome",
+    "image": "/images/services/residential.jpg",
+    "features": [
+      "Custom architectural design",
+      "High-quality material sourcing",
+      "Structural engineering",
+      "Interior finishing & fit-out",
+      "Project management from start to finish",
+      "Post-construction support"
+    ],
+    "priceRange": "PKR 5M – 50M+"
+  },
+  {
+    "id": 2,
+    "title": "Commercial Building",
+    "slug": "commercial-building",
+    "shortDescription": "High-performance commercial spaces built to power your business.",
+    "description": "From office towers to retail complexes, we construct commercial buildings that are functional, aesthetically impressive, and built to last. We ensure compliance with all commercial building codes.",
+    "icon": "FaBuilding",
+    "image": "/images/services/commercial.jpg",
+    "features": [
+      "Office buildings & towers",
+      "Retail & shopping centers",
+      "Industrial warehouses",
+      "Hospitality & hotels",
+      "Structural steel & concrete work",
+      "MEP systems integration"
+    ],
+    "priceRange": "PKR 20M – 500M+"
+  },
+  {
+    "id": 3,
+    "title": "Renovation & Remodeling",
+    "slug": "renovation-remodeling",
+    "shortDescription": "Transform your existing space into something extraordinary.",
+    "description": "Breathe new life into your property with our renovation and remodeling services. We handle everything from full gut renovations to targeted upgrades, preserving what you love while modernizing the rest.",
+    "icon": "FaTools",
+    "image": "/images/services/renovation.jpg",
+    "features": [
+      "Full property renovations",
+      "Kitchen & bathroom remodels",
+      "Extension & additions",
+      "Facade upgrades",
+      "Structural reinforcement",
+      "Modern finishing touches"
+    ],
+    "priceRange": "PKR 500K – 15M+"
+  },
+  {
+    "id": 4,
+    "title": "Civil Engineering",
+    "slug": "civil-engineering",
+    "shortDescription": "Expert civil engineering solutions for infrastructure and development.",
+    "description": "Our civil engineering team handles complex infrastructure projects including roads, bridges, drainage systems, and utility networks. We bring technical expertise and precision to every challenge.",
+    "icon": "FaHardHat",
+    "image": "/images/services/civil.jpg",
+    "features": [
+      "Road & highway construction",
+      "Bridge & flyover work",
+      "Drainage & sewerage systems",
+      "Water supply infrastructure",
+      "Site development & earthworks",
+      "Geotechnical engineering"
+    ],
+    "priceRange": "PKR 10M – 1B+"
+  },
+  {
+    "id": 5,
+    "title": "Interior Design & Fit-Out",
+    "slug": "interior-design",
+    "shortDescription": "Elegant interiors crafted to reflect your personality and lifestyle.",
+    "description": "Our interior design team creates stunning, functional spaces that perfectly blend form and function. From concept to completion, we handle every detail of your interior fit-out.",
+    "icon": "FaCouch",
+    "image": "/images/services/interior.jpg",
+    "features": [
+      "3D interior visualization",
+      "Space planning & layout",
+      "Custom furniture & joinery",
+      "False ceiling & lighting design",
+      "Flooring & wall treatments",
+      "Smart home integration"
+    ],
+    "priceRange": "PKR 1M – 20M+"
+  },
+  {
+    "id": 6,
+    "title": "Project Management",
+    "slug": "project-management",
+    "shortDescription": "End-to-end project oversight ensuring on-time, on-budget delivery.",
+    "description": "Our experienced project managers ensure your construction project is delivered on time, within budget, and to the highest quality standards. We coordinate all stakeholders and provide full transparency throughout.",
+    "icon": "FaClipboardList",
+    "image": "/images/services/management.jpg",
+    "features": [
+      "Project planning & scheduling",
+      "Cost estimation & budgeting",
+      "Contractor coordination",
+      "Quality control & inspections",
+      "Risk management",
+      "Regular progress reporting"
+    ],
+    "priceRange": "5–8% of project value"
+  }
+]
